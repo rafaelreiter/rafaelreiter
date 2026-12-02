@@ -2,7 +2,7 @@
 
 ## Negócios, sistemas e inteligência artificial aplicados a problemas reais
 
-Sou graduando em **Gestão Empresarial e Negócios pela Faculdade de Tecnologia de São Paulo**, com experiência prática empreendendo em diferentes setores.
+Sou formado em **Gestão Empresarial e Negócios pela Faculdade de Tecnologia de São Paulo**, com experiência prática empreendendo em diferentes setores.
 
 Uno visão de negócio, desenvolvimento de sistemas e o uso coordenado de diferentes modelos e agentes de IA para transformar processos manuais, planilhas complexas e ideias em soluções digitais funcionais.
 
