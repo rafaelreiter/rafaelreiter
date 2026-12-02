@@ -26,7 +26,7 @@ As 30 saídas eram JSON válido; nenhuma satisfez simultaneamente os caminhos e 
 
 **TCC avaliado com nota 10:** Integração de inteligência artificial a processos gerenciais: desenvolvimento e avaliação experimental no GereBem.
 
-[Artigo completo](https://rafael-reiter-ia-portfolio.rafaelreiter.chatgpt.site/assets/Rafael-Reiter-TCC-IA-GereBem.pdf) · [Dados sintéticos e análise reproduzível](https://rafael-reiter-ia-portfolio.rafaelreiter.chatgpt.site/assets/avaliacao-ia-relatorios.zip)
+[Artigo completo](https://rafael-reiter-ia-portfolio.rafaelreiter.chatgpt.site/assets/Rafael-Reiter-TCC-IA-GereBem.pdf) · [Código, dados sintéticos e análise reproduzível](https://github.com/rafaelreiter/avaliacao-ia-relatorios)
 
 ## Negócio e implantação — Centauro / Vendex
 
